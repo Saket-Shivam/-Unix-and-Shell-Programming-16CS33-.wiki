@@ -28,6 +28,7 @@ Attribute: -o
 Command Output Explanation:  Include information related to networking timers.                                           
 ![](https://github.com/Saket-Shivam/-Unix-and-Shell-Programming-16CS33-/blob/master/netstat%20-o.JPG)                                                       
                                                                                                                                         
+comment: Images Shown in this page is a part of output as output of some commands contains multiple lines which were unable to be adjusted in a single page.
 
 
 
