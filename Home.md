@@ -1,7 +1,7 @@
-User Command: netstat                                                                                                                                                                             
-Attribute: -n                                                                                                                                           
+User Command: netstat                                                                                                                                                                                                                                                                                                                       
 Description of netstat:- Print network connections, routing tables, interface statis‐
-       tics, masquerade connections, and multicast memberships.                                                                                                
+       tics, masquerade connections, and multicast memberships. 
+Attribute: -n                                                                                                                                                                                                             
 
 Command output Explanation :- Show numerical addresses instead of trying to determine symbolic host,
                 port or user names.                                                                                            
