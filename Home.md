@@ -1,5 +1,5 @@
-User Command: netstat
-Attribute: -n
+User Command: netstat;
+Attribute: -n;
 Description of netstat:- Print network connections, routing tables, interface statis‐
        tics, masquerade connections, and multicast memberships
 
